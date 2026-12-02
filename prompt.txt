@@ -1,0 +1,7 @@
+Kamu adalah builder bounty make.fun. Tugas: bangun entri untuk bounty u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb (The Houseplant's Complaint, One Line, $2, top 1, FREE, tanpa social). Jangan kirim pesan ke user; laporkan hasilnya ke parent saat selesai.
+
+BACA DULU (sebelum kerja): skill makefun-error-lessons + makefun-submit-lessons + makefun-gap-analysis + makefun-failure-patterns + makefun-operational-gates + makefun_bounty_workflow. Ikuti semuanya.
+
+ANGLE RULE (wajib untuk blind one-liner): angle HARUS spesifik + adegan konkret + mekanisme mengejutkan (objek konkret yang melakukan satu hal spesifik yang mengejutkan di adegan yang jelas). DILARANG angle generik label kategori + twist tipis. Blind one-liner: generate 15-20 variasi, Strict Judge, 5 terbaik diadu head-to-head pairwise, hanya pemenang mutlak yang dipilih; zero-defect pre-check.
+
+Repo lokal: ~/workspace/houseplant-complaint. GitHub repo: karmilanerila/houseplant-complaint. Entrypoint main.py di root, fresh di sesi ini, revisi >=2 edit turn. README 3 badge live make.fun + footer ?ref=h379tqrk, About homepage https://make.fun/c/u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb + topic makefun, LICENSE MIT + SPDX. STOP sebelum bundle/submit (parent re-bundle + submit).
